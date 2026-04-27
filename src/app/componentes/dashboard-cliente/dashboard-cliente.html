@@ -1,0 +1,30 @@
+<nav class="flex flex-col gap-2">
+  <a routerLink="productos" class="p-2 hover:bg-slate-700 rounded text-white">
+    📦 Ver Productos
+  </a>
+  <a routerLink="carrito" class="p-2 hover:bg-slate-700 rounded text-white">
+    🛒 Mi Carrito
+  </a>
+  <a routerLink="pedidos" class="p-2 hover:bg-slate-700 rounded text-white">
+    🚚 Mis Pedidos
+  </a>
+  
+  <hr class="border-slate-600 my-2">
+  
+  <a routerLink="/home" class="p-2 text-red-400 hover:text-red-300">
+    🚪 Cerrar Sesión
+  </a>
+</nav>
+<div class="flex h-screen bg-gray-100">
+  <aside class="w-64 bg-slate-800 text-white p-4">
+    <app-nav-cliente></app-nav-cliente>
+  </aside>
+
+  <div class="flex-1 flex flex-col overflow-hidden">
+    <app-header class="shadow-md"></app-header>
+
+    <main class="flex-1 overflow-x-hidden overflow-y-auto p-6">
+      <router-outlet></router-outlet>
+    </main>
+  </div>
+</div>
